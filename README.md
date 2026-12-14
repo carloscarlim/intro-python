@@ -2,7 +2,7 @@
 
 Material introdutório de Python para quem nunca programou, com dados reais e abertos de segurança pública do estado do Rio de Janeiro, publicados pelo Instituto de Segurança Pública (ISP-RJ).
 
-Os simuladores abrem direto no navegador, sem instalar nada. Em cada problema, você monta o algoritmo em português, escolhe a linha de cada passo (em Python ou em português estruturado), executa linha a linha e confere a resposta.
+Os simuladores abrem direto no navegador, sem instalar nada; os notebooks abrem no Google Colab. Em cada problema, você monta o algoritmo em português, escolhe a linha de cada passo (em Python ou em português estruturado), executa linha a linha e confere a resposta.
 
 ## Conteúdo
 
@@ -12,6 +12,9 @@ Os simuladores abrem direto no navegador, sem instalar nada. Em cada problema, v
 | S0c – Conceitos de Python | 17 conceitos (variáveis, tipos, operadores, texto e conversão), cada um com um problema curto | [Abrir](https://carloscarlim.github.io/intro-python/simuladores/s0c_conceitos_python.html) |
 | S0b – Monte a lógica | Seis problemas com dados reais que juntam os conceitos do S0c | [Abrir](https://carloscarlim.github.io/intro-python/simuladores/s0b_monte_a_logica.html) |
 | B2 – Lógica de programação: variáveis, operadores e decisão | Nove exercícios simples em português estruturado, com as regras do Python e as palavras em português: variáveis e tipos, operadores e decisão (se, senão se, senão) | [Abrir](https://carloscarlim.github.io/intro-python/simuladores/b2_algoritmos.html) |
+| B3a – Repetição e listas | Treze exercícios em português estruturado: repetição (enquanto, para), contador e acumulador, listas e lista de listas | [Abrir](https://carloscarlim.github.io/intro-python/simuladores/b3_repeticao.html) |
+| B4a – Tuplas e dicionários | Sete exercícios em português estruturado: tuplas, listas de tuplas e dicionários (ler, alterar, incluir, contar e somar por categoria) | [Abrir](https://carloscarlim.github.io/intro-python/simuladores/b4_tuplas_dicionarios.html) |
+| NB04 – Do português estruturado ao Python | Notebook para o Colab: o primeiro contato com o Colab, a troca de palavras do português estruturado para o Python e seis exercícios com teste | [Abrir no Colab](https://colab.research.google.com/github/carloscarlim/intro-python/blob/main/notebooks/NB04_do_portugues_ao_python.ipynb) |
 
 Novos materiais entram aos poucos.
 
