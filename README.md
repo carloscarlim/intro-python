@@ -15,6 +15,8 @@ Os simuladores abrem direto no navegador, sem instalar nada; os notebooks abrem 
 | B3a – Repetição e listas | Treze exercícios em português estruturado: repetição (enquanto, para), contador e acumulador, listas e lista de listas | [Abrir](https://carloscarlim.github.io/intro-python/simuladores/b3_repeticao.html) |
 | B4a – Tuplas e dicionários | Sete exercícios em português estruturado: tuplas, listas de tuplas e dicionários (ler, alterar, incluir, contar e somar por categoria) | [Abrir](https://carloscarlim.github.io/intro-python/simuladores/b4_tuplas_dicionarios.html) |
 | NB04 – Do português estruturado ao Python | Notebook para o Colab: o primeiro contato com o Colab, a troca de palavras do português estruturado para o Python e seis exercícios com teste | [Abrir no Colab](https://colab.research.google.com/github/carloscarlim/intro-python/blob/main/notebooks/NB04_do_portugues_ao_python.ipynb) |
+| NB05 – Funções | Notebook para o Colab: def, parâmetros, return, print e return, assert e erros comuns, com seis exercícios com teste, sem dados | [Abrir no Colab](https://colab.research.google.com/github/carloscarlim/intro-python/blob/main/notebooks/NB05_funcoes.ipynb) |
+| NB05B – Programação com IA | Notebook para o Colab: dez exercícios em que o código é pedido a um assistente de IA e conferido; cinco sem dados e cinco com a série mensal por CISP do ISP-RJ | [Abrir no Colab](https://colab.research.google.com/github/carloscarlim/intro-python/blob/main/notebooks/NB05B_programacao_com_ia.ipynb) |
 
 Novos materiais entram aos poucos.
 
